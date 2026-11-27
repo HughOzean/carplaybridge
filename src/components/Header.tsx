@@ -18,7 +18,7 @@ export default function Header({ locale }: { locale: "en" | "zh" }) {
   const settleTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
   const languageHash = active ? `#${active}` : "";
-  const sourceLabel = locale === "zh" ? "GitHub 上的网站源码" : "Website source on GitHub";
+  const sourceLabel = locale === "zh" ? "在 GitHub 查看 Android 应用源码" : "View Android app source on GitHub";
 
   useEffect(() => {
     let frame = 0;
@@ -116,7 +116,7 @@ export default function Header({ locale }: { locale: "en" | "zh" }) {
           <a href={`${basePath}/zh/${languageHash}`} hrefLang="zh-CN" lang="zh-CN" aria-current={locale === "zh" ? "page" : undefined}>中文</a>
         </div>
         <button className="menu-toggle" aria-label={locale === "zh" ? (menuOpen ? "关闭导航" : "打开导航") : (menuOpen ? "Close navigation" : "Open navigation")} aria-expanded={menuOpen} aria-controls="navigation" onClick={() => setMenuOpen(!menuOpen)}>{locale === "zh" ? (menuOpen ? "关闭 −" : "菜单 +") : (menuOpen ? "Close −" : "Menu +")}</button>
-        <a className="source-link" href="https://github.com/HughOzean/carplaybridge" aria-label={sourceLabel} title={sourceLabel}>
+        <a className="source-link" href="https://github.com/HughOzean/carplaybridge/tree/android-source" aria-label={sourceLabel} title={sourceLabel}>
           GitHub <span aria-hidden="true">↗</span>
         </a>
       </div>

@@ -1,0 +1,10 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <activity android:name=".UiRenderProbeActivity" android:exported="true"
+            android:taskAffinity="${applicationId}.renderprobe" />
+        <activity android:name=".SystemTlsProbeActivity" android:exported="true" />
+        <activity android:name=".AndroidAutoProbeActivity" android:exported="true" />
+        <activity android:name=".AndroidAutoBridgeProbeActivity" android:exported="true" />
+        <activity android:name=".LifecycleProbeActivity" android:exported="true" />
+    </application>
+</manifest>

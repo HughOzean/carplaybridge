@@ -1,0 +1,29 @@
+<resources>
+    <color name="page">#101114</color>
+    <color name="card">#191B20</color>
+    <color name="border">#2D3038</color>
+    <color name="hero_border">#2D3038</color>
+    <color name="text">#F5F5F7</color>
+    <color name="muted">#B0B1B9</color>
+    <color name="subtle">#9799A4</color>
+    <color name="accent">#1F5EFF</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="badge">#172955</color>
+    <color name="badge_text">#91B1FF</color>
+    <color name="neutral_badge">#282A32</color>
+    <color name="neutral_text">#BEC0CA</color>
+    <color name="error_badge">#422D2B</color>
+    <color name="error_text">#E9B09C</color>
+    <color name="button_secondary">#24262E</color>
+    <color name="button_border">#3D404C</color>
+    <color name="button_text">#ECECF2</color>
+    <color name="art_fill">#20232A</color>
+    <color name="art_stroke">#ADB3C2</color>
+    <color name="art_panel">#292D37</color>
+    <color name="art_tile">#343946</color>
+    <color name="art_line">#424957</color>
+    <color name="connected_accent">#34D88B</color>
+    <color name="connected_badge">#16372B</color>
+    <color name="connected_text">#52E5A0</color>
+    <color name="control_ripple">#24FFFFFF</color>
+</resources>

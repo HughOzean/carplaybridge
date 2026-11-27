@@ -1,0 +1,54 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="16dp"
+    android:background="@drawable/bg_help_android_auto">
+    <TextView style="@style/FieldLabel" android:text="@string/prepare_android_auto"
+        android:textColor="@color/badge_text" android:accessibilityHeading="true" />
+    <TextView style="@style/HelpBody" android:text="@string/same_phone_mode_android_auto_17_4_no"
+        android:layout_marginTop="4dp" android:textSize="11sp" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="20dp" android:orientation="horizontal">
+        <TextView style="@style/HelpNumber" android:text="1" android:background="@drawable/bg_card" />
+        <LinearLayout style="@style/HelpWords">
+            <TextView style="@style/HelpTitle" android:text="@string/open_android_auto_settings" />
+            <TextView style="@style/HelpBody" android:text="@string/use_the_button_below_to_open_android_auto" />
+            <Button android:id="@+id/help_android_auto_settings"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:minHeight="48dp" android:layout_marginTop="10dp"
+                android:paddingHorizontal="12dp" android:paddingVertical="10dp"
+                android:text="@string/open_android_auto_settings_2" android:textAllCaps="false"
+                android:textSize="13sp" android:fontFamily="sans-serif-medium"
+                android:textColor="@color/on_accent" android:background="@drawable/bg_connect"
+                android:backgroundTint="@null" android:stateListAnimator="@null" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="20dp" android:orientation="horizontal">
+        <TextView style="@style/HelpNumber" android:text="2" android:background="@drawable/bg_card" />
+        <LinearLayout style="@style/HelpWords">
+            <TextView style="@style/HelpTitle" android:text="@string/enable_developer_mode_once" />
+            <TextView style="@style/HelpBody" android:text="@string/scroll_to_the_bottom_tap_version_and_permission" />
+            <TextView style="@style/HelpBody" android:layout_marginTop="7dp"
+                android:text="@string/already_enabled_skip_this_step_it_is_only" android:textSize="11sp"
+                android:textColor="@color/badge_text" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="20dp" android:orientation="horizontal">
+        <TextView style="@style/HelpNumber" android:text="3" android:background="@drawable/bg_card" />
+        <LinearLayout style="@style/HelpWords">
+            <TextView style="@style/HelpTitle" android:text="@string/start_the_head_unit_server" />
+            <TextView style="@style/HelpBody" android:text="@string/open_the_top_right_menu_and_choose_start" />
+            <TextView style="@style/HelpBody" android:text="@string/keep_the_server_running_then_return_to_playbridge"
+                android:textSize="11sp" android:textColor="@color/badge_text" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="1dp"
+        android:layout_marginTop="18dp" android:background="@color/border" />
+    <TextView style="@style/HelpBody" android:layout_marginTop="12dp"
+        android:text="@string/how_do_i_know_it_is_running"
+        android:fontFamily="sans-serif-medium" android:textColor="@color/text" />
+    <TextView style="@style/HelpBody"
+        android:text="@string/the_menu_changes_to_stop_head_unit_server" />
+</LinearLayout>

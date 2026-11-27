@@ -1,0 +1,43 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="16dp" android:background="@drawable/bg_help_android_auto">
+    <TextView style="@style/FieldLabel" android:text="@string/prepare_your_phone_s_car_app"
+        android:textColor="@color/badge_text" android:accessibilityHeading="true" />
+    <TextView style="@style/HelpBody" android:text="@string/for_car_apps_that_provide_carlife_wireless_connection" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="20dp" android:orientation="horizontal">
+        <TextView style="@style/HelpNumber" android:text="1" android:background="@drawable/bg_card" />
+        <LinearLayout style="@style/HelpWords">
+            <TextView style="@style/HelpTitle" android:text="@string/open_your_phone_s_car_app" />
+            <TextView style="@style/HelpBody" android:text="@string/for_example_honor_s_car_app_or_carlife" />
+            <Button android:id="@+id/help_carlife_open" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:minHeight="48dp" android:layout_marginTop="10dp"
+                android:text="@string/open_car_app" android:textAllCaps="false" android:textSize="13sp"
+                android:textColor="@color/on_accent" android:background="@drawable/bg_connect"
+                android:backgroundTint="@null" android:stateListAnimator="@null" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="20dp" android:orientation="horizontal">
+        <TextView style="@style/HelpNumber" android:text="2" android:background="@drawable/bg_card" />
+        <LinearLayout style="@style/HelpWords">
+            <TextView style="@style/HelpTitle" android:text="@string/enable_carlife_wireless_connection" />
+            <TextView style="@style/HelpBody" android:text="@string/choose_carlife_or_carlife_wireless_connection_in_the" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="20dp" android:orientation="horizontal">
+        <TextView style="@style/HelpNumber" android:text="3" android:background="@drawable/bg_card" />
+        <LinearLayout style="@style/HelpWords">
+            <TextView style="@style/HelpTitle" android:text="@string/return_to_playbridge" />
+            <TextView style="@style/HelpBody" android:text="@string/keep_the_car_app_running_tap_ready_continue" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView style="@style/HelpBody" android:layout_marginTop="20dp"
+        android:text="@string/no_carlife_wireless_option_your_car_app_must" />
+    <Button android:id="@+id/help_carlife_continue" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:minHeight="48dp" android:layout_marginTop="16dp"
+        android:text="@string/ready_continue" android:textAllCaps="false" android:textSize="13sp"
+        android:textColor="@color/on_accent" android:background="@drawable/bg_connect"
+        android:backgroundTint="@null" android:stateListAnimator="@null" />
+</LinearLayout>

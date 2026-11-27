@@ -1,0 +1,33 @@
+# Android and native build output
+**/.gradle/
+**/.xmake/
+**/build/
+**/local.properties
+/app/src/main/jniLibs/
+/app/src/main/assets/LICENSE
+/app/src/main/assets/*_LICENSE.txt
+/app/src/main/assets/THIRD_PARTY_NOTICES.md
+/artifacts/
+*.apk
+*.aab
+
+# Local configuration and signing
+/.signing/
+.idea/
+.env*
+*.jks
+*.keystore
+*.p12
+keystore.properties
+release.properties
+
+# Known public test fixtures are checked in
+*.pem
+!/app/src/debug/assets/aap-cert.pem
+!/app/src/debug/assets/aap-key.pem
+!/app/src/test/resources/aap-cert.pem
+!/app/src/test/resources/aap-key.pem
+
+# Python
+__pycache__/
+*.py[cod]

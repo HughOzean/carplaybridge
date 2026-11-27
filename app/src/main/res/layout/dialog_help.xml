@@ -1,0 +1,97 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:paddingHorizontal="16dp" android:paddingBottom="16dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:background="@drawable/bg_card" android:clipToOutline="true">
+        <LinearLayout android:id="@+id/help_header" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical"
+            android:paddingHorizontal="24dp" android:paddingTop="24dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/connection_guide" android:textSize="11sp" android:textColor="@color/badge_text" />
+                    <TextView android:id="@+id/help_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="@string/connect_carplay" android:textSize="24sp" android:fontFamily="sans-serif-medium" android:textColor="@color/text" android:accessibilityHeading="true" />
+                </LinearLayout>
+                <Button android:id="@+id/help_close" android:layout_width="48dp" android:layout_height="48dp"
+                    android:minWidth="0dp" android:minHeight="0dp" android:padding="0dp" android:text="×" android:textSize="24sp"
+                    android:contentDescription="@string/close_setup_guide" android:textColor="@color/muted" android:background="@drawable/bg_disconnect"
+                    android:backgroundTint="@null" android:stateListAnimator="@null" />
+            </LinearLayout>
+            <TextView android:id="@+id/help_requirement" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:text="@string/use_a_wireless_carplay_receiver_and_a_phone"
+                android:textSize="12sp" android:textColor="@color/muted" android:lineSpacingExtra="4dp" />
+
+            <LinearLayout android:id="@+id/help_tabs" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="18dp"
+                android:orientation="horizontal" android:padding="4dp"
+                android:background="@drawable/bg_help_android_auto" android:visibility="gone">
+                <Button android:id="@+id/help_tab_android_auto" android:layout_width="0dp"
+                    android:layout_height="wrap_content" android:layout_weight="1" android:minHeight="48dp"
+                    android:minWidth="0dp" android:paddingHorizontal="8dp" android:paddingVertical="8dp"
+                    android:text="@string/set_up_android_auto" android:textSize="12sp" android:textAllCaps="false"
+                    android:fontFamily="sans-serif-medium" android:backgroundTint="@null" android:stateListAnimator="@null" />
+                <Button android:id="@+id/help_tab_carplay" android:layout_width="0dp"
+                    android:layout_height="wrap_content" android:layout_weight="1" android:minHeight="48dp"
+                    android:minWidth="0dp" android:paddingHorizontal="8dp" android:paddingVertical="8dp"
+                    android:text="@string/connect_carplay" android:textSize="12sp" android:textAllCaps="false"
+                    android:fontFamily="sans-serif-medium" android:backgroundTint="@null" android:stateListAnimator="@null" />
+            </LinearLayout>
+        </LinearLayout>
+        <ScrollView android:id="@+id/help_scroll" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:overScrollMode="never">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:paddingHorizontal="24dp" android:paddingTop="16dp" android:paddingBottom="24dp">
+                <include android:id="@+id/help_android_auto" layout="@layout/help_android_auto"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone" />
+                <include android:id="@+id/help_carlife" layout="@layout/help_carlife"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone" />
+                <LinearLayout android:id="@+id/help_carplay" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:id="@+id/help_pairing_heading" style="@style/FieldLabel"
+                android:layout_marginTop="24dp" android:text="@string/then_connect_carplay"
+                android:textColor="@color/badge_text" android:accessibilityHeading="true"
+                android:visibility="gone" />
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:orientation="horizontal">
+                <TextView style="@style/HelpNumber" android:text="1" />
+                <LinearLayout style="@style/HelpWords">
+                    <TextView style="@style/HelpTitle" android:text="@string/turn_on_bluetooth_and_wi_fi" />
+                    <TextView style="@style/HelpBody" android:text="@string/for_first_time_pairing_keep_your_phone_unlocked" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:orientation="horizontal">
+                <TextView style="@style/HelpNumber" android:text="2" />
+                <LinearLayout style="@style/HelpWords">
+                    <TextView style="@style/HelpTitle" android:text="@string/select_this_phone_on_your_receiver" />
+                    <TextView style="@style/HelpBody" android:text="@string/open_carplay_or_bluetooth_pairing_on_your_receiver" />
+                    <TextView android:id="@+id/help_phone_name" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp" android:textSize="15sp" android:fontFamily="sans-serif-medium"
+                        android:textColor="@color/badge_text" android:maxLines="2" android:ellipsize="end" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:orientation="horizontal">
+                <TextView style="@style/HelpNumber" android:text="3" />
+                <LinearLayout style="@style/HelpWords">
+                    <TextView style="@style/HelpTitle" android:text="@string/confirm_pairing_and_connect" />
+                    <TextView android:id="@+id/help_connect_body" style="@style/HelpBody" android:text="@string/accept_the_prompts_on_your_phone_and_receiver" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView android:id="@+id/help_reconnect_hint" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp"
+                android:text="@string/already_paired_open_playbridge_and_wait_for_your"
+                android:textSize="12sp" android:textColor="@color/muted" android:lineSpacingExtra="4dp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+                android:text="@string/projection_pauses_after_locking_your_phone_allow_background"
+                android:textSize="12sp" android:textColor="@color/muted" android:lineSpacingExtra="4dp" />
+            <Button android:id="@+id/help_discover" android:layout_width="match_parent" android:layout_height="52dp"
+                android:layout_marginTop="20dp" android:text="@string/make_this_phone_discoverable" android:textAllCaps="false" android:textSize="15sp"
+                android:fontFamily="sans-serif-medium" android:textColor="@color/on_accent" android:background="@drawable/bg_connect"
+                android:backgroundTint="@null" android:stateListAnimator="@null" />
+            <TextView android:id="@+id/help_settings" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="4dp"
+                android:gravity="center" android:text="@string/check_permissions_and_background_settings" android:textSize="12sp"
+                android:textColor="@color/badge_text" android:clickable="true" android:focusable="true"
+                android:background="@drawable/bg_touch_feedback" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</FrameLayout>

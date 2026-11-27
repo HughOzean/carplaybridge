@@ -12,7 +12,7 @@ const { values } = parseArgs({ options: {
 const root = resolve("out");
 const basePath = values["base-path"].replace(/\/$/, "");
 if (basePath && !/^\/[A-Za-z0-9_/-]+$/.test(basePath)) {
-  throw new Error("Use a path such as /PlayBridge, or an empty base path.");
+  throw new Error("Use a path such as /carplaybridge, or an empty base path.");
 }
 await stat(resolve(root, "index.html"));
 const types = {

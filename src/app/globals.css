@@ -90,6 +90,26 @@ html{scroll-padding-top:var(--header-offset,110px)}
 .bilingual-header .nav-links a:hover{background:var(--soft);color:var(--green)}
 .bilingual-header .nav-links a[aria-current=location]{background:var(--green);color:#fff}
 .header-controls{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.source-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 36px;
+  padding-inline: 6px;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.source-link:hover { text-decoration: underline; }
+@media (max-width: 420px) {
+  .bilingual-header .nav-bar { width: calc(100% - 24px); }
+  .source-link { min-height: 44px; padding-inline: 3px; }
+  .source-link span { display: none; }
+}
+@media (max-width: 360px) {
+  .bilingual-header .brand > svg { display: none; }
+}
 .language-switch{display:flex;align-items:center;gap:2px;padding:3px;border:1px solid #cbd4bf;border-radius:6px;font-size:11px;line-height:1.5;white-space:nowrap}
 .language-switch a{display:block;padding:5px 7px;border-radius:3px;color:#63705d}
 .language-switch a:hover{color:var(--green);background:var(--soft)}

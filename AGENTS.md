@@ -34,7 +34,7 @@
 | `scripts/preview.mjs` | 本地静态预览，支持匹配构建路径的 `--base-path` |
 | `postcss.config.mjs` | Tailwind PostCSS 插件 |
 | `.env.example` | 可选构建前缀 `NEXT_PUBLIC_BASE_PATH`；根路径开发无需环境变量 |
-| `README.md` | 启动方式、内容边界、发布前要求及已有验证记录 |
+| `README.md` | 产品功能简介 |
 
 - `@/*` 指向 `src/*`。
 - 根布局与路由保留服务端组件边界；`Home.tsx` 当前是使用 `useState` 的客户端组件。
@@ -49,7 +49,7 @@
 # 首次安装或需要按锁文件恢复依赖时
 npm ci
 
-# 本地开发；默认沿用 README 的端口并仅监听回环地址
+# 本地开发；默认沿用 CONTRIBUTING.md 的端口并仅监听回环地址
 npm run dev -- --hostname 127.0.0.1 --port 3101
 
 # TypeScript 检查与生产构建，依次执行
@@ -60,8 +60,8 @@ npm run build
 npm start -- --hostname 127.0.0.1 --port 3101
 
 # 验证 GitHub Pages 项目子路径
-NEXT_PUBLIC_BASE_PATH=/PlayBridge npm run build
-npm start -- --base-path /PlayBridge --port 3101
+NEXT_PUBLIC_BASE_PATH=/carplaybridge npm run build
+npm start -- --base-path /carplaybridge --port 3101
 ```
 
 - 不覆盖或终止不属于当前任务的已有服务；端口被占用时选用空闲端口并说明。
@@ -82,7 +82,7 @@ npm start -- --base-path /PlayBridge --port 3101
 - 新增客户端组件只用于确有交互需求的部分。Metadata 继续使用 Next.js 的服务端元数据接口。
 - 使用严格类型，不通过关闭类型检查、忽略构建错误或大范围使用 `any` 来绕过问题。
 - 新增依赖时说明必要性，并通过 npm 同步锁文件；不无关升级框架或替换包管理器。
-- 不复制其他项目的密钥、追踪代码、业务内容或部署配置。README 中引用的 AirMirror 路径仅是技术栈背景，不是本项目运行依赖。
+- 不复制其他项目的密钥、追踪代码、业务内容或部署配置。
 - 用户未要求时，不添加分析追踪、数据收集、CMS、API 后端或对外发布操作。
 
 ## 5. 页面与可访问性验收
@@ -124,5 +124,5 @@ npm start -- --base-path /PlayBridge --port 3101
 ## 8. 交付标准
 
 - 总结实际修改、执行过的检查、关键假设和未验证项；失败时给出原因，不写成通过。
-- 行为、运行方式或上线要求改变时同步更新 `README.md`，带日期的验证记录只记录当次实际结果。
+- 产品功能改变时同步更新 `README.md`，贡献和运行流程改变时更新 `CONTRIBUTING.md`，带日期的验证记录只记录当次实际结果。
 - 文档任务不顺带修改产品代码；实现任务完成后继续做适当验证，不停留在建议阶段。

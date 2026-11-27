@@ -6,7 +6,6 @@
 - Final asset: `public/images/playbridge-parked-scene.webp`.
 - Dimensions: 1122 × 1402 pixels; 222,706 bytes (approximately 217.5 KiB).
 - Processing: generated PNG converted to WebP with the existing `sharp` package, quality 88, effort 6. No dependency added.
-- Source: `/Users/haiyang/.codex/generated_images/01a1aebf-481b-7aa0-b86b-03a9f7d3c48e/exec-3746a92b-91eb-489a-9b19-23299c43945d.png` (original retained outside the repository).
 - Visual review: parked unbranded car, no people, forest overlook, dashboard screen and mounted phone showing generic map illustrations. Both displays remain near the center for responsive cropping. No readable product text or logos visible.
 - Display requirements: show a visible AI-generated concept-scene caption and descriptive alternative text; do not label this a screenshot or vehicle test.
 

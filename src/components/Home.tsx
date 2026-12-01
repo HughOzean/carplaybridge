@@ -58,7 +58,7 @@ export default function Home({ locale = "en" }: { locale?: "en" | "zh" }) {
         <div className="download-copy">
           <div className="eyebrow">{t("开启下一次连接", "THE NEXT CONNECTION")}</div>
           <h2 id="download-heading">{t("下载", "Download")}<br/>{t("PlayBridge。", "PlayBridge.")}</h2>
-          <p>{t("下载实验版本，探索连接的可能。安装前请先核对手机与接收端要求。", "An experimental build, ready to explore. Check your phone and receiver requirements before installing.")}</p>
+          <p>{t("PlayBridge 的 Android 应用现已支持简体中文。安装前请先核对手机与接收端要求。", "The PlayBridge Android app now supports Simplified Chinese. Check your phone and receiver requirements before installing.")}</p>
           <p className="download-parked-note">{t("请仅在安全停车后设置和测试。设备与车辆兼容性仍有待验证。", "Set up and test only while safely parked. Device and vehicle compatibility is still to be verified.")}</p>
         </div>
         <div className="release-area">

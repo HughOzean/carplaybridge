@@ -12,3 +12,4 @@ The [Android app source code](https://github.com/HughOzean/carplaybridge/tree/an
 - Forwards video and audio from the phone’s car interface to the receiver.
 - Sends supported touch input from the receiver back to the phone.
 - Guides users through Bluetooth, Wi-Fi, app permissions and background settings.
+- Includes a Simplified Chinese interface in the Android app starting with version 0.3.0.

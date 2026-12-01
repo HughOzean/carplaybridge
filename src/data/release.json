@@ -1,14 +1,14 @@
 {
-  "version": "0.2.9",
-  "versionCode": 20,
+  "version": "0.3.0",
+  "versionCode": 21,
   "packageName": "com.playbridge.app",
   "minSdk": 31,
   "androidVersion": "Android 12",
   "architecture": "arm64-v8a",
-  "sizeBytes": 382236,
-  "sizeLabel": "373.3 KiB",
-  "sha256": "a6378f662568f6685c9566eff28d2a1eb7dc3383d8808c6b9d873a67c2d9053c",
-  "downloadUrl": "https://github.com/HughOzean/carplaybridge/releases/download/v0.2.9/PlayBridge-0.2.9-arm64-release.apk",
-  "releaseUrl": "https://github.com/HughOzean/carplaybridge/releases/tag/v0.2.9",
-  "checksumUrl": "https://github.com/HughOzean/carplaybridge/releases/download/v0.2.9/PlayBridge-0.2.9-arm64-release.apk.sha256"
+  "sizeBytes": 394580,
+  "sizeLabel": "385.3 KiB",
+  "sha256": "560884f242fa9bf0721496aa04f12ad32b247520d48c70d86e071ae4b8c909c5",
+  "downloadUrl": "https://github.com/HughOzean/carplaybridge/releases/download/v0.3.0/PlayBridge-0.3.0-arm64-release.apk",
+  "releaseUrl": "https://github.com/HughOzean/carplaybridge/releases/tag/v0.3.0",
+  "checksumUrl": "https://github.com/HughOzean/carplaybridge/releases/download/v0.3.0/PlayBridge-0.3.0-arm64-release.apk.sha256"
 }

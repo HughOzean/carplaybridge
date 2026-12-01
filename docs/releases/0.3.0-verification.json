@@ -1,0 +1,57 @@
+{
+  "verified_on": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "file_name": "PlayBridge-0.3.0-arm64-release.apk",
+  "size_bytes": 394580,
+  "sha256": "560884f242fa9bf0721496aa04f12ad32b247520d48c70d86e071ae4b8c909c5",
+  "package_name": "com.playbridge.app",
+  "version_name": "0.3.0",
+  "version_code": 21,
+  "min_sdk": 31,
+  "minimum_android": "Android 12 (API 31)",
+  "target_sdk": 34,
+  "debuggable": false,
+  "debuggable_basis": "Android default with the manifest attribute absent.",
+  "native_abis": [
+    "arm64-v8a"
+  ],
+  "resource_locales": [
+    "default",
+    "zh-Hans"
+  ],
+  "zip_integrity_passed": true,
+  "signature": {
+    "tool": "Google Android SDK Build Tools 35.0.1 apksigner",
+    "result": "verified",
+    "exit_code": 0,
+    "v1": false,
+    "v2": true,
+    "v3": false,
+    "v3_1": false,
+    "v4": false,
+    "source_stamp": false,
+    "signer_count": 1,
+    "certificate_dn": "CN=CarPlayWith",
+    "certificate_sha256": "cad40e7599394d0816465fcfc726e68e84b3cb86b12b54ed3f5325f0707bcf31",
+    "key_algorithm": "RSA",
+    "key_bits": 3072
+  },
+  "previous_apk_comparison": {
+    "version_name": "0.2.9",
+    "version_code": 20,
+    "sha256": "a6378f662568f6685c9566eff28d2a1eb7dc3383d8808c6b9d873a67c2d9053c",
+    "signature_verified": true,
+    "package_name_matches": true,
+    "certificate_sha256_matches": true,
+    "resource_locales": [
+      "default"
+    ]
+  },
+  "tools": {
+    "manifest_and_resources": "Google Android SDK Build Tools 35.0.1 aapt2",
+    "zip_integrity": "unzip -tq"
+  },
+  "limitations": [
+    "Device installation, upgrade, runtime language selection and receiver or vehicle behavior were not tested."
+  ]
+}
